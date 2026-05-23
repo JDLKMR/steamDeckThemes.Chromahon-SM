@@ -2,7 +2,7 @@
     "name": "CapyMenu (Steam Menu)",
     "display_name": "Chromahon (Steam Menu)",
     "author": "Mugen",
-    "version": "v3.0.0",
+    "version": "v3.0.1",
     "manifest_version": 9,
     "dependencies": {
 		"CapyInputs": {}
