@@ -1,8 +1,8 @@
-[class="_1BbM8Qq8OL5N8gL4PYH397"]:has(.gpfocus) {
+._1BbM8Qq8OL5N8gL4PYH397:has(.gpfocus) {
     position: relative;
 }
 
-[class="_1BbM8Qq8OL5N8gL4PYH397"]:has(.gpfocus)::after {
+._1BbM8Qq8OL5N8gL4PYH397:has(.gpfocus)::after {
     content: "";
     position: absolute;
     bottom: 0;
